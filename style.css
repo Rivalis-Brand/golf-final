@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+.tabs button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.tab-content {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+video {
+    width: 300px;
+    border: 2px solid white;
+}
+
+img {
+    width: 300px;
+    margin-top: 10px;
+}
+
+#results {
+    margin-top: 20px;
+    background: #111;
+    padding: 10px;
+    border-radius: 10px;
+}
