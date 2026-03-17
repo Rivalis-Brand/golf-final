@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rivalis Golf AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- MediaPipe -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Rivalis Golf AI Coach</h1>
+
+    <div class="tabs">
+        <button onclick="switchTab('upload')" class="active" id="upload-tab">Upload</button>
+        <button onclick="switchTab('camera')" id="camera-tab">Camera</button>
+    </div>
+
+    <!-- Upload -->
+    <div id="upload-content" class="tab-content">
+        <input type="file" id="fileInput" accept="image/*">
+        <img id="preview" />
+        <button onclick="analyzeUpload()">Analyze Swing</button>
+    </div>
+
+    <!-- Camera -->
+    <div id="camera-content" class="tab-content hidden">
+        <video id="video" autoplay playsinline></video>
+        <button onclick="startCamera()">Start Camera</button>
+        <button onclick="analyzeCamera()">Analyze Live</button>
+    </div>
+
+    <div id="results">
+        <h2>Results</h2>
+        <p id="score">Score: --</p>
+        <p id="feedback"></p>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
